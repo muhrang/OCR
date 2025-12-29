@@ -1,0 +1,58 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+pip-wheel-metadata/
+.pytest_cache/
+.coverage
+*.log
+*.tmp
+
+# ===== Jupyter / Colab =====
+.ipynb_checkpoints/
+*.ipynb
+*.sav
+
+# ===== Virtualenv =====
+.venv/
+venv/
+ENV/
+env/
+
+# ===== OS / Editor =====
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ===== Data / Outputs (OCR image / result) =====
+data/
+dataset/
+images/
+input/
+output/
+results/
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.tif
+*.tiff
+*.gif
+*.csv
+*.xlsx
+
+# ===== Secrets =====
+.env
+*.key
+*.pem
+
+# ===== Model / OCR caches =====
+.easyocr/
+easyocr/
+models/
