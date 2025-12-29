@@ -1,0 +1,8 @@
+opencv-python
+numpy
+easyocr
+pandas
+FinanceDataReader
+python-Levenshtein
+jamo
+requests
